@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="src/ChargeMaster/ChargeMaster.csproj" />
+  <Project Path="examples/ReadStatus/ReadStatus.csproj" />
+  <Project Path="tests/ProtocolTests.csproj" />
+  <Project Path="examples/Control/Control.csproj" />
+</Solution>
