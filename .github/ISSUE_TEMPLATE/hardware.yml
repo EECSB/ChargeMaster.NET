@@ -1,0 +1,46 @@
+name: Physical charger report
+description: Report a successful or failed read-only check on a real charger
+title: "[Hardware] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        See the [verification guide](https://github.com/EECSB/ChargeMaster.NET/blob/main/AGENTS.md). Report only what you observed. Leave the battery disconnected and the charger idle. Do not start a program or write settings for this report.
+  - type: input
+    id: model
+    attributes:
+      label: Manufacturer and model from the physical label
+      description: Omit serial numbers and other unique identifiers.
+    validations:
+      required: true
+  - type: input
+    id: revision
+    attributes:
+      label: Tested Git revision or package version
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Linux distribution, CPU architecture and .NET SDK
+  - type: textarea
+    id: results
+    attributes:
+      label: Read-only results or failure
+      description: Include the simulator result, probe exit code and sanitized measurements. If discovery failed, describe where it stopped. No USB paths, raw logs or screenshots.
+    validations:
+      required: true
+  - type: textarea
+    id: comparison
+    attributes:
+      label: What did the charger display show?
+      description: Compare idle state and firmware when visible. Record any differences or write unavailable.
+    validations:
+      required: true
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Evidence
+      options:
+        - label: I used a physical charger and removed identifying information.
+          required: true

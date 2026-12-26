@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <PackageId>ChargeMaster.NET</PackageId>
+    <Version>0.2.0</Version>
+    <Authors>EECSB</Authors>
+    <PackageLicenseExpression>0BSD</PackageLicenseExpression>
+    <Title>ChargeMaster.NET</Title>
+    <Copyright>Copyright (c) EECSB</Copyright>
+    <PackageReadmeFile>PACKAGE.md</PackageReadmeFile>
+    <PackageIcon>icon.png</PackageIcon>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);1591</NoWarn>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <Description>C# USB HID driver for Turnigy Accucel-6, SkyRC B6, D, Q and Neo families and Voltcraft Ultimate 1000 W. Linux transport, program review and live telemetry.</Description>
+    <PackageProjectUrl>https://github.com/EECSB/ChargeMaster.NET</PackageProjectUrl>
+    <PackageTags>Turnigy;Accucel;SkyRC;B6;B6AC;Voltcraft;ChargeMaster;charger;USB;HID;Linux;RaspberryPi</PackageTags>
+    <RepositoryUrl>https://github.com/EECSB/ChargeMaster.NET</RepositoryUrl>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="../../PACKAGE.md;../../icon.png;../../THIRD-PARTY-NOTICES.txt;../../LICENSE;../../PROTOCOL.md" Pack="true" PackagePath="/" />
+  </ItemGroup>
+</Project>
